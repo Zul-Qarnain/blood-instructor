@@ -6,7 +6,7 @@ description: Structured LLM extraction in Blood — define an instructor.Schema,
 # blood-instructor
 
 Package `instructor` (repo `Zul-Qarnain/blood-instructor`), pinned to
-Blood 0.0.26. Blood is pre-alpha; its TLS is unaudited — no production
+Blood 0.0.28. Blood is pre-alpha; its TLS is unaudited — no production
 secrets.
 
 ## Install

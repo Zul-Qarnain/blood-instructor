@@ -7,7 +7,7 @@
 | 0.3.x | Yes |
 | < 0.3 | No |
 
-This package is pre-1.0 and pinned to Blood 0.0.26, which is itself
+This package is pre-1.0 and pinned to Blood 0.0.28, which is itself
 pre-alpha with unaudited TLS/crypto. Do not use it for production
 secrets or payments yet. Security fixes land in the latest 0.3.x
 release; please upgrade before reporting an issue against an older

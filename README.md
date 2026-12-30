@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/Zul-Qarnain/blood-instructor/actions/workflows/ci.yml/badge.svg)](https://github.com/Zul-Qarnain/blood-instructor/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![Blood 0.0.26](https://img.shields.io/badge/Blood-0.0.26-red.svg)](https://github.com/anomalyco/blood)
+[![Blood 0.0.28](https://img.shields.io/badge/Blood-0.0.28-red.svg)](https://github.com/anomalyco/blood)
 [![Tests](https://img.shields.io/badge/tests-80%20offline-brightgreen.svg)](#develop)
 [![blood.supply](https://img.shields.io/badge/blood.supply-zul--qarnain%2Finstructor-red.svg)](https://blood.supply/registry/#/zul-qarnain/instructor)
 [![Docs](https://img.shields.io/badge/docs-zul--qarnain.github.io-blue.svg)](https://zul-qarnain.github.io/blood-instructor/)
@@ -42,7 +42,7 @@ library; this is an original implementation for Blood, no code copied.
 > **Pre-alpha warning:** Blood itself is early pre-alpha with no backward
 > compatibility before 1.0, and its TLS/crypto are unaudited. Do not use
 > this package (or Blood's TLS) for production secrets or payments yet.
-> This package is pinned to Blood **0.0.26**.
+> This package is pinned to Blood **0.0.28**.
 
 ## Features
 

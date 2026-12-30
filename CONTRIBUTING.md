@@ -36,7 +36,7 @@ blocking merge: `star-gate` is a required status check on `main`.
   ```
 
 - Blood is pre-alpha: pin versions and expect breakage. This package is
-  pinned to Blood 0.0.26.
+  pinned to Blood 0.0.28.
 - Write examples, tests, and docs in English so everyone can follow.
 - If you change behaviour, add or update tests and note it in
   `CHANGELOG.md`.
